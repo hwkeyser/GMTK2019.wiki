@@ -12,6 +12,8 @@ The Handley Page Type O was an early biplane bomber used by Britain during the F
 
 The impression made by the Type O was such that for many years after the war, any large aircraft came to be called a “Handley Page” in Britain and entered the dictionary as such.
 
+(Source: http://www.eastboldre.org/handleypage.html.)
+
 ### Performance
 
 * Maximum speed: 97.5 mph (84.7 kn, 157 km/h)
