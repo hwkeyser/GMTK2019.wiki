@@ -35,3 +35,7 @@ https://sketchfab.com/3d-models/hp400-21a553764dac4fd6be5ccaec7808f48e
 2. is an ominous bassline
 3. is an ominous church organ
 4. will be an ominous (?) sutoharp.
+
+## Planning
+
+Ideation doc: https://docs.google.com/document/d/1Gdt-0zgzyiw_PgI3eF7jOYWyF6RcTmrh4oobf5uYW94/edit#heading=h.38432xalrdfr
