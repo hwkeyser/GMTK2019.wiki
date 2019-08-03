@@ -2,7 +2,7 @@ Quick discussion on the lfs issue:
 
 Are you having a problem where images and assets are replaced with plaintext file info?
 
-First you need to download git lfs. Type it's git-lfs on homebrew on mac and in the aur on arch. Otherwise, go to the [site](https://git-lfs.github.com/) to download it.
+First you need to download git lfs. It's git-lfs on homebrew on mac and in the aur on arch. Otherwise, go to the [site](https://git-lfs.github.com/) to download it.
 
 Then go to the repo and type $ git lfs install
 
