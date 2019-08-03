@@ -1,5 +1,3 @@
-# The Plane
-
 ## Description
 
 The Handley Page Type O was an early biplane bomber used by Britain during the First World War. At the time, it was the largest aircraft that had been built in the UK and one of the largest in the world. It was built in two major versions, the Handley Page O/100 (H.P.11) and Handley Page O/400 (H.P.12).
